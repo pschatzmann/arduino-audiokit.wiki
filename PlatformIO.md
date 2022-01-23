@@ -9,7 +9,7 @@ board = esp32dev
 framework = arduino
 lib_deps = https://github.com/pschatzmann/arduino-audiokit-hal
 lib_ldf_mode = deep+
-build_flags = -DCORE_DEBUG_LEVEL=5 
+build_flags = -DCORE_DEBUG_LEVEL=5 -DAUDIOKIT_BOARD=5 
 monitor_speed = 115200
 ```
 3. Create you sketch
