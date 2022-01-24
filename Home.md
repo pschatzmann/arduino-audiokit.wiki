@@ -1,1 +1,1 @@
-Welcome to the arduino-audiokit-hal wiki!
+Using the Library with [PlatformIO](https://github.com/pschatzmann/arduino-audiokit/wiki/PlatformIO)
