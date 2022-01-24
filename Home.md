@@ -1,1 +1,2 @@
 Using the Library with [PlatformIO](https://github.com/pschatzmann/arduino-audiokit/wiki/PlatformIO)
+[Problems with the SD Drive](https://github.com/pschatzmann/arduino-audiokit/wiki/Problems-with-the-SD-Drive)
