@@ -14,3 +14,5 @@ monitor_speed = 115200
 ```
 3. Create you sketch
 4. Compile
+
+The full list of the supported settings can be found in [AudioKitSettings.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/AudioKitSettings.h)
