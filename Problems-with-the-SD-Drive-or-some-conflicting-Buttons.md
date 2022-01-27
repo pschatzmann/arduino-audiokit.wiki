@@ -5,3 +5,13 @@ You can also switch off the automatic SD initialization:
 - At runtime: by setting the sd_active to false in the AudioKitConfig that is passed to the begin method.
 
 Please note that an active SD drive might also deactivate some of the buttons because the same GPIOs are used.
+
+Example:
+```
+  auto cfg = kit.defaultConfig();
+  cfg.bits_per_sample = 16;
+  cfg.channels = 1;
+  cfg.sample_rate = 8000;
+  cfg.sd_active = false;
+  kit.begin(cfg);
+```
