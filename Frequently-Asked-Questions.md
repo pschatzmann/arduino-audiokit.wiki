@@ -1,4 +1,4 @@
-- Question: Unfortunately, after compiling and flashing your code (i.e. player-sd-audiokit), I am getting on the serial monitor of my Arduino IDE 1.8.11 the following error messages.
+- Question: Unfortunately, after compiling and flashing your code (i.e. player-sd-audiokit), I am getting the following error messages.
 ```
 rst:0x1 (POWERON_RESET),boot:0x1f (SPI_FAST_FLASH_BOOT)
 configsip: 0, SPIWP:0xee
