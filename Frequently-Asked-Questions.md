@@ -1,0 +1,69 @@
+Question 
+- Unfortunately, after compiling and flashing your code (i.e. player-sd-audiokit), I am getting on the serial monitor of my Arduino IDE 1.8.11 the following error messages.
+```
+rst:0x1 (POWERON_RESET),boot:0x1f (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1184
+load:0x40078000,len:12804
+ho 0 tail 12 room 4
+load:0x40080400,len:3032
+entry 0x400805e4
+[D] AudioKit.h : 173 - audio_tools::AudioKitStreamConfig audio_tools::AudioKitStream::defaultConfig(audio_tools::RxTxMode)
+[D] AudioKit.h : 181 - void audio_tools::AudioKitStream::begin(audio_tools::AudioKitStreamConfig)
+[I] I2SConfig.h : 78 - rx/tx mode: TX
+[I] I2SConfig.h : 79 - port_no: 0
+[I] I2SConfig.h : 80 - is_master: Master
+[I] I2SConfig.h : 81 - sample rate: 44100
+[I] I2SConfig.h : 82 - bits per sample: 16
+[I] I2SConfig.h : 83 - number of channels: 2
+[I] I2SConfig.h : 84 - i2s_format: I2S_STD_FORMAT
+[I] I2SConfig.h : 92 - pin_bck: 14
+[I] I2SConfig.h : 93 - pin_ws: 15
+[I] I2SConfig.h : 94 - pin_data: 0
+[D] AudioKit.h : 31 - AudioKitConfig audio_tools::AudioKitStreamConfig::toAudioKitConfig()
+[D] AudioKit.h : 127 - -> AUDIO_HAL_CODEC_MODE_DECODE
+[D] AudioKit.h : 94 - audio_hal_iface_format_t audio_tools::AudioKitStreamConfig::toFormat()
+[D] AudioKit.h : 109 - -> 0
+[D] AudioKit.h : 67 - audio_hal_iface_samples_t audio_tools::AudioKitStreamConfig::toSampleRate()
+[D] AudioKit.h : 78 - -> 44100
+[D] AudioKit.h : 50 - audio_hal_iface_bits_t audio_tools::AudioKitStreamConfig::toBits()
+[D] AudioKit.h : 57 - -> 16
+[W] AudioKit.h : 43 - sd_active = true
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   ->Wire.endTransmission: 2
+Error:   codec init failed!
+Error:   audio_hal_init
+[E] AudioKit.h : 185 - begin faild: please verify your AUDIOKIT_BOARD setting: 5
+```
+  - Answer: There are 2 versions of the board: new newer ones use a ES8388 audio chip, the older ones an AC101. 
+Unfortunately both of them are v2.2. I think you have an old board, so just change the value to 6 in the configuration as indicated in the readme of the project.
+
+
