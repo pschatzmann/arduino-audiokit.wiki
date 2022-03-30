@@ -1,4 +1,5 @@
-The working of the SD drive depends on the dip switches. Please check the documentation of your board. Usually all switches must be set to on or off! And do not forget to reboot your board after changing the settings.
+The working of the SD drive depends on the dip switches. Please check the documentation of your board. Usually the setting OFF, ON, ON, OFF, OFF is recommended.  
+
 Please note that an active SD drive might also deactivate some of the buttons because the same GPIOs are used.
 
 You can also switch off the automatic SD initialization:
