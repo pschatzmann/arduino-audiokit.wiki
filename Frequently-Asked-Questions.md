@@ -66,24 +66,8 @@ __Answer__: As the error message indicates you have selected __the wrong AUDIOKI
 
 - __Question__: __The AI Thinker AudioKit 2957 has a low max volume on speakers as well as headphones.__
 
-__Answer__: You can try to update the es8388_set_voice_volume() method in main/src/audio_driver/es8388/es8388.c
-
-```
-esp_err_t es8388_set_voice_volume(int volume) {
-  esp_err_t res = ESP_OK;
-  if (volume < 0) volume = 0;
-  else if (volume > 100) volume = 100;
-  volume /= 3;
-  res = es_write_reg(ES8388_ADDR, ES8388_DACCONTROL4, volume);
-  res |= es_write_reg(ES8388_ADDR, ES8388_DACCONTROL5, volume);
-  res |= es_write_reg(ES8388_ADDR, ES8388_DACCONTROL24, volume);
-  res |= es_write_reg(ES8388_ADDR, ES8388_DACCONTROL25, volume);
-  res |= es_write_reg(ES8388_ADDR, ES8388_DACCONTROL26, volume);
-  res |= es_write_reg(ES8388_ADDR, ES8388_DACCONTROL27, volume);
-  return res;
-}
-```
-
+__Answer__:  In AudioKitSettings.h set the AI_THINKER_ES8388_VOLUME_HACK to 1
+#define AI_THINKER_ES8388_VOLUME_HACK 1
 
 
 
