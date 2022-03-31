@@ -62,7 +62,7 @@ Error:   codec init failed!
 Error:   audio_hal_init
 [E] AudioKit.h : 185 - begin faild: please verify your AUDIOKIT_BOARD setting: 5
 ```
-    -> Answer: As the error message indicates you have selected __the wrong AUDIOKIT_BOARD__. There are 2 versions of the __AI Thinker AudioKit board__: new newer ones use a ES8388 audio chip (use 5), the older ones an AC101 (use 6). Unfortunately both of them are v2.2. I think you have an old board, so just change the value to 6 in the configuration as indicated in the [readme](https://github.com/pschatzmann/arduino-audiokit) of the project.
+-> Answer: As the error message indicates you have selected __the wrong AUDIOKIT_BOARD__. There are 2 versions of the __AI Thinker AudioKit board__: new newer ones use a ES8388 audio chip (use 5), the older ones an AC101 (use 6). Unfortunately both of them are v2.2. I think you have an old board, so just change the value to 6 in the configuration as indicated in the [readme](https://github.com/pschatzmann/arduino-audiokit) of the project.
 
 - Question: __The AI Thinker AudioKit 2957 has a low max volume on speakers as well as headphones.__
 
