@@ -66,8 +66,10 @@ __Answer__: As the error message indicates you have selected __the wrong AUDIOKI
 
 - __Question__: __The AI Thinker AudioKit 2957 has a low max volume on speakers as well as headphones.__
 
-__Answer__:  In AudioKitSettings.h set the AI_THINKER_ES8388_VOLUME_HACK to 1
+__Answer__:  In AudioKitSettings.h change setting AI_THINKER_ES8388_VOLUME_HACK to 1
+```
 #define AI_THINKER_ES8388_VOLUME_HACK 1
+```
 
 
 - __Question__: What board do I need to select in the Arduino Boards Manager
