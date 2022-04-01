@@ -70,4 +70,6 @@ __Answer__:  In AudioKitSettings.h set the AI_THINKER_ES8388_VOLUME_HACK to 1
 #define AI_THINKER_ES8388_VOLUME_HACK 1
 
 
+- __Question__: What board do I need to select in the Arduino Boards Manager
 
+__Answer:__ I suggest to use the generic ESP32 Dev Module
