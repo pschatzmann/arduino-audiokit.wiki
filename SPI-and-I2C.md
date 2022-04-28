@@ -1,0 +1,10 @@
+It seems that most people are not familiar with their boards. 
+
+# I2C
+
+I2C channel 0 is used to communicate with the audio chip. So you can't use Wire and have to use Wire1 instead!
+
+
+# SPI
+
+SPI is used to communicate with the SD Drive. So one way to deal with this is to deactivate the SD in the AudioKitSettings.h. An other possiblity is to use another port: see https://www.esp32.com/viewtopic.php?t=20755
