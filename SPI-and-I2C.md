@@ -2,7 +2,7 @@ It seems that most people are not familiar with their boards.
 
 # I2C
 
-I2C channel 0 is usually used to communicate with the audio chip. So you can't use Wire and have to use Wire1 instead!
+I2C channel 0 is usually used to communicate with the audio chip. So you can't use Wire (on channel 0) and have to use Wire1 instead!
 
 
 # SPI
