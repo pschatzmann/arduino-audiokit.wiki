@@ -7,4 +7,4 @@ I2C channel 0 is usually used to communicate with the audio chip. So if you want
 
 # SPI
 
-SPI (using VSPI) is used to communicate with the SD Drive. So one way to deal with this is to deactivate the SD in the AudioKitSettings.h. An other possibility is to use another HSPI: see https://www.esp32.com/viewtopic.php?t=20755
+SPI (using VSPI) is used to communicate with the SD Drive. So one way to deal with this is to deactivate the SD in the AudioKitSettings.h. An other possibility is to use the HSPI: see https://www.esp32.com/viewtopic.php?t=20755
