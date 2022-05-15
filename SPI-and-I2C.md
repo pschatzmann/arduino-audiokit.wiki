@@ -2,8 +2,9 @@ It seems that most people are not familiar with their boards.
 
 # I2C
 
-In the latest version, I2C channel 1 is now used by default to communicate with the audio chip. This can be changed with the help of __AUDIOKIT_WIRE__ in AudioKitSettings.h. This allows you to use the Wire object w/o impacting the AudioKit.
+In the latest version, I2C channel 1 is now used by default to communicate with the audio chip. This allows you to use the Wire object w/o impacting the AudioKit.
 
+This can be changed - if needed - with the help of __AUDIOKIT_WIRE__ in AudioKitSettings.h. 
 
 
 # SPI
