@@ -78,6 +78,6 @@ __Answer__:  In AudioKitSettings.h change setting AI_THINKER_ES8388_VOLUME_HACK 
 
 
 - __Question__: I am getting compile errors
-  - Make sure that the Compiler warnings are set to default (in the Preferences)
-  - Make sure that you use a recent ESP32 version: Versions >= 1.0.6 have been tested
+  - Make sure that the Compiler warnings are set to __default__ (in the Preferences)
+  - Make sure that you use a __recent ESP32 board implementation version__: Versions >= 1.0.6 have been tested
   
