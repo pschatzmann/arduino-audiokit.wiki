@@ -77,6 +77,7 @@ __Answer__:  In AudioKitSettings.h change setting AI_THINKER_ES8388_VOLUME_HACK 
 ```
 
 
-- __Question__: What board do I need to select in the Arduino Boards Manager
-
-__Answer:__ I suggest to use the generic ESP32 Dev Module
+- __Question__: I am getting compile errors
+  - Make sure that the Compiler warnings are set to default (in the Preferences)
+  - Make sure that you use a recent ESP32 version: Versions >= 1.0.6 have been tested
+  
