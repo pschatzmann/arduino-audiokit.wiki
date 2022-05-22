@@ -1,19 +1,3 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
-
-<HTML>
-<HEAD>
-	
-	<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html; charset=utf-8">
-	<TITLE></TITLE>
-	<META NAME="GENERATOR" CONTENT="LibreOffice 4.0.6.2 (MacOSX)">
-	<STYLE>
-		<!-- 
-		BODY,DIV,TABLE,THEAD,TBODY,TFOOT,TR,TH,TD,P { font-family:"Arial"; font-size:x-small }
-		 -->
-	</STYLE>
-	
-</HEAD>
-
 <BODY TEXT="#000000">
 <TABLE CELLSPACING="0" COLS="10" BORDER="0">
 	<COLGROUP SPAN="2" WIDTH="115"></COLGROUP>
