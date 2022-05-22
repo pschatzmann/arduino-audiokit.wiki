@@ -110,11 +110,12 @@
 
 </HTML>
 
--1) lyrat_v4_3
--2) lyrat_v4_2 - DRAFT Not Tested
--3) lyrat_mini_v1_1 - DRAFT Not Tested
--4) esp32_s2_kaluga_1_v1_2 - DRAFT Not Tested
--5) ai_thinker (ES8388) 2957 3478
--6) ai_thinker (AC101) 2762 2957
--7) ai_thinker (ES8388) 2957
--8) generic_es8388
+Selected Boards:
+-1 lyrat_v4_3
+-2 lyrat_v4_2 - DRAFT Not Tested
+-3 lyrat_mini_v1_1 - DRAFT Not Tested
+-4 esp32_s2_kaluga_1_v1_2 - DRAFT Not Tested
+-5 ai_thinker (ES8388) 2957 3478
+-6 ai_thinker (AC101) 2762 2957
+-7 ai_thinker (ES8388) 2957
+-10 generic_es8388
