@@ -4,4 +4,4 @@ To define a new board follow these steps:
 3) Add the missing files: board.c, board.h, board_def.h, board_pins_config.c. You can take the original from espressif as starting point
 4) Compare your copied files with one of the existing implementations and apply the necessary changes
    - Wrap the code of the board.c and board_pins_config.c in #if AUDIOKIT_BOARD== your number from step 1 #endif
-   - Add/Replace additional includes
+   - Add additional includes/Replace includes
