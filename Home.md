@@ -4,3 +4,4 @@
 - [SPI and I2C](https://github.com/pschatzmann/arduino-audiokit/wiki/SPI-and-I2C)
 - Supported [Sampling Rates](https://github.com/pschatzmann/arduino-audiokit/wiki/Supported-Sampling-Rates)
 - [GPIO by Selected Board](https://github.com/pschatzmann/arduino-audiokit/wiki/GPIO-Overview-by-Selected-Board)
+- [Supporting new Boards](https://github.com/pschatzmann/arduino-audiokit/wiki/Adding-Support-for-a-new-Board)
