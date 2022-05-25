@@ -5,4 +5,4 @@ To define a new board follow these steps:
 4) Compare your copied files with one of the existing implementations and apply the necessary changes
    - Wrap the code of the board.c and board_pins_config.c in #if AUDIOKIT_BOARD== your number from step 1 #endif
    - Add additional includes/Replace includes
-5) Add the missing logic in src/audio_hal/audiokit_board.h
+5) Add the new logic in src/audio_hal/audiokit_board.h
