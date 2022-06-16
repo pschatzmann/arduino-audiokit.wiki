@@ -81,3 +81,6 @@ __Answer__:  In AudioKitSettings.h change setting AI_THINKER_ES8388_VOLUME_HACK 
   - Make sure that the Compiler warnings are set to __default__ (in the Preferences)
   - Make sure that you use a __recent ESP32 board implementation version__: Versions >= 1.0.6 have been tested
   
+- __Question__: I am using a #define AUDIOKIT_BOARD 5 in my sketch, but this does not work
+
+__Answer__: In the Readme it is clearly indicated that this does not work and that you must update the libraries/arduino-audiokit/src/AudioKitSettings.h file
