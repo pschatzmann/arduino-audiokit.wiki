@@ -14,3 +14,5 @@ Example:
   cfg.sd_active = false;
   kit.begin(cfg);
 ```
+
+If you have any issues with the formatting I suggest to use the [official SD Formatter](https://www.sdcard.org/downloads/formatter/)
