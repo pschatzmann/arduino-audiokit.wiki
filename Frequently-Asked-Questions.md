@@ -71,7 +71,7 @@ __Answer__: As the error message indicates you have selected __the wrong AUDIOKI
 
 - __Question__: The volume is too low
 
-__Answer__:  You can adjust the volume in the sketch by calling setVolume() method. The value can be between 0 (mute) and 100 (max volume)
+__Answer__:  You can adjust the volume in the sketch by calling setVolume() method. The value can be between 0 (mute) and 100 (max volume) or 0.0 and 1.0 if you prefer floats. Please note that if you use the AudioPlayer it has an additional volume control (on top of the AudioKit volume). In this case also set player.setVolume(1.0) for max volume.
 ```
 kit.setVolume(value);
 ```
