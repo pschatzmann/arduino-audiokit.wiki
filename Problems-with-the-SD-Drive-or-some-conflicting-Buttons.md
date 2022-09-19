@@ -1,3 +1,4 @@
+## SD / SDFAT Library
 The working of the SD drive depends on the dip switches. Please check the documentation of your board. Usually the setting OFF, ON, ON, OFF, OFF is recommended.  
 
 Please note that an active SD drive might also deactivate some of the buttons because the same GPIOs are used.
@@ -14,5 +15,9 @@ Example:
   cfg.sd_active = false;
   kit.begin(cfg);
 ```
+## SDMMC Library
+
+All DIP Switches must be in the on position
+
 
 If you have any issues with the formatting I suggest to use the [official SD Formatter](https://www.sdcard.org/downloads/formatter/)
