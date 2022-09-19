@@ -19,5 +19,6 @@ Example:
 
 All DIP Switches must be in the on position
 
+## Formatting
 
 If you have any issues with the formatting I suggest to use the [official SD Formatter](https://www.sdcard.org/downloads/formatter/)
