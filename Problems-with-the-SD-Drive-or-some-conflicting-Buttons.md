@@ -25,7 +25,7 @@ In some exceptional cases you might want to use the SD of the kit w/o setting ou
 
 void setup() {
     SPI.begin(PIN_AUDIO_KIT_SD_CARD_CLK, PIN_AUDIO_KIT_SD_CARD_MISO, PIN_AUDIO_KIT_SD_CARD_MOSI, PIN_AUDIO_KIT_SD_CARD_CS);
-...
+    ...
 ```
 
 
