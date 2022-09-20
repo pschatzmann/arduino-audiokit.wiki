@@ -24,9 +24,6 @@ In some exceptional cases you might want to use the SD of the AudioKit w/o setti
 // #define PIN_AUDIO_KIT_SD_CARD_MOSI 15
 // #define PIN_AUDIO_KIT_SD_CARD_CLK  14
 
-SdSpiConfig sdcfg(PIN_AUDIO_KIT_SD_CARD_CS, DEDICATED_SPI, SD_SCK_MHZ(10) , &AUDIOKIT_SD_SPI);
-AudioSourceSDFAT source(startFilePath, ext, sdcfg);
-
 void setup() {
     SPI.begin(PIN_AUDIO_KIT_SD_CARD_CLK, PIN_AUDIO_KIT_SD_CARD_MISO, PIN_AUDIO_KIT_SD_CARD_MOSI, PIN_AUDIO_KIT_SD_CARD_CS);
     ...
