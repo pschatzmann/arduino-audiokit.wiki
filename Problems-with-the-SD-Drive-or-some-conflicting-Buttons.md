@@ -15,7 +15,7 @@ Example:
   cfg.sd_active = false;
   kit.begin(cfg);
 ```
-In some exceptional cases you might want to use the SD of the kit w/o setting out any input or output stream from the kit. In this case you have to initialize the SD pins yourself:
+In some exceptional cases you might want to use the SD of the AudioKit w/o setting up any AudioKitStrem. In this case you have to initialize the SD pins yourself:
 
 ```
 #define PIN_AUDIO_KIT_SD_CARD_CS 13
