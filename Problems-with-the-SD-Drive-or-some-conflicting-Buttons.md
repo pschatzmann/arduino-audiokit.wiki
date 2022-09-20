@@ -18,10 +18,11 @@ Example:
 In some exceptional cases you might want to use the SD of the AudioKit w/o setting up any AudioKitStream. In this case you have to initialize the SD SPI pins yourself:
 
 ```
-#define PIN_AUDIO_KIT_SD_CARD_CS 13
-#define PIN_AUDIO_KIT_SD_CARD_MISO 2
-#define PIN_AUDIO_KIT_SD_CARD_MOSI 15
-#define PIN_AUDIO_KIT_SD_CARD_CLK  14
+// These pins are defined by the HAL
+// #define PIN_AUDIO_KIT_SD_CARD_CS 13  
+// #define PIN_AUDIO_KIT_SD_CARD_MISO 2
+// #define PIN_AUDIO_KIT_SD_CARD_MOSI 15
+// #define PIN_AUDIO_KIT_SD_CARD_CLK  14
 
 void setup() {
     SPI.begin(PIN_AUDIO_KIT_SD_CARD_CLK, PIN_AUDIO_KIT_SD_CARD_MISO, PIN_AUDIO_KIT_SD_CARD_MOSI, PIN_AUDIO_KIT_SD_CARD_CS);
