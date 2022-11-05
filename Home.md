@@ -1,6 +1,7 @@
 - [Frequently Asked Questions](https://github.com/pschatzmann/arduino-audiokit/wiki/Frequently-Asked-Questions)
 - Using the Library with [PlatformIO](https://github.com/pschatzmann/arduino-audiokit/wiki/PlatformIO)
 - [Problems with the SD Drive](https://github.com/pschatzmann/arduino-audiokit/wiki/Problems-with-the-SD-Drive-or-some-conflicting-Buttons)
+- [Debugging](https://github.com/pschatzmann/arduino-audiokit/wiki/Debugging)
 - [SPI and I2C](https://github.com/pschatzmann/arduino-audiokit/wiki/SPI-and-I2C)
 - Supported [Sampling Rates](https://github.com/pschatzmann/arduino-audiokit/wiki/Supported-Sampling-Rates)
 - [GPIO by Selected Board](https://github.com/pschatzmann/arduino-audiokit/wiki/GPIO-Overview-by-Selected-Board)
