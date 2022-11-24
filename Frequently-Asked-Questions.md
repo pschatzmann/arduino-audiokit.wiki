@@ -83,7 +83,7 @@ __Answer__:  In AudioKitSettings.h change setting AI_THINKER_ES8388_VOLUME_HACK 
 ```
 #define AI_THINKER_ES8388_VOLUME_HACK 1
 ```
-
+I also added the option 2 [based on the proposal provided by rfob](https://github.com/pschatzmann/arduino-audiokit/issues/45)
 
 - __Question__: I am getting compile errors
   - Make sure that the Compiler warnings are set to __default__ (in the Preferences)
