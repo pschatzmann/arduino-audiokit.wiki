@@ -164,7 +164,6 @@ Selected Boards:
 - 5 ai_thinker (ES8388) 2957 3478
 - 6 ai_thinker (AC101) 2762 2957
 - 7 ai_thinker (ES8388) 2957
-- 10 generic_es8388
+- 10 generic_es8388 
 
-When you use 10) and PlatformIO, you can override each pin individually in the platformio.ini file. For the available defines please check the  
-[board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8388/board_def.h)
+When you use __generic_es8388__ with PlatformIO, you can override each pin individually in the platformio.ini file. For the available defines please check the [board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8388/board_def.h)
