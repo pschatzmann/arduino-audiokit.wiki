@@ -1,3 +1,15 @@
+Selected Boards:
+
+- 1 lyrat_v4_3 (ES8388)
+- 2 lyrat_v4_2 (ES8388) - DRAFT Not Tested
+- 3 lyrat_mini_v1_1 (ES8311) - DRAFT Not Tested
+- 4 esp32_s2_kaluga_1_v1_2 (ES8311) - DRAFT Not Tested
+- 5 ai_thinker (ES8388) 2957 3478
+- 6 ai_thinker (AC101) 2762 2957
+- 7 ai_thinker (ES8388) 2957
+- 10 generic_es8388 
+
+
 <TABLE CELLSPACING="0" COLS="10" BORDER="0">
 	<COLGROUP SPAN="2" WIDTH="115"></COLGROUP>
 	<COLGROUP WIDTH="53"></COLGROUP>
@@ -155,15 +167,5 @@
 
 </TABLE>
 
-Selected Boards:
-
-- 1 lyrat_v4_3 (ES8388)
-- 2 lyrat_v4_2 (ES8388) - DRAFT Not Tested
-- 3 lyrat_mini_v1_1 (ES8311) - DRAFT Not Tested
-- 4 esp32_s2_kaluga_1_v1_2 (ES8311) - DRAFT Not Tested
-- 5 ai_thinker (ES8388) 2957 3478
-- 6 ai_thinker (AC101) 2762 2957
-- 7 ai_thinker (ES8388) 2957
-- 10 generic_es8388 
 
 When you use __generic_es8388__ with PlatformIO, you can override each pin individually in the platformio.ini file. For the available defines please check the [board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8388/board_def.h)
