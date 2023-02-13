@@ -170,6 +170,8 @@ Selected Boards:
 
 When you use __generic_es8388__ with PlatformIO, you can override each pin individually in the platformio.ini file. For the available defines please check the [board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8388/board_def.h)
 
+## Defines 
+
 The following defines are defined in the board_def.h:
  
 - PIN_AUDIO_KIT_SD_CARD_CS 
