@@ -172,7 +172,7 @@ When you use __generic_es8388__ with PlatformIO, you can override each pin indiv
 
 ## Defines 
 
-The following defines are defined in the board_def.h:
+The following defines are usually available in the board_def.h:
  
 - PIN_AUDIO_KIT_SD_CARD_CS 
 - PIN_AUDIO_KIT_SD_CARD_MISO 
