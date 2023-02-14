@@ -1,4 +1,6 @@
-The sampling rates that the audio chip is supporting are limited. Here are the supported rates
+The sampling rates that the audio chip is supporting are limited!
+ 
+Here are the supported rates
 
 - 8000
 - 11025
