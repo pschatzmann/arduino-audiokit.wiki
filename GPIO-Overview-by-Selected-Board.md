@@ -11,26 +11,6 @@ Selected Boards:
 - 11 generic_es8311
 
 
-<!DOCTYPE html>
-
-<html>
-<head>
-	
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 7.3.7.2 (Linux)"/>
-	<style type="text/css">
-		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
-		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
-		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
-		comment { display:none;  } 
-	</style>
-	
-</head>
-
-<body>
-
-
 Interface | Pin | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 10 | 11
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 I2C | sda | 18 | 18 | 18 | 8 | 33 | 33 | 18 | 33 | 18
@@ -45,10 +25,6 @@ SPI | miso | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2
 SPI | mosi | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15
 SPI | clk | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14
 
-
-</body>
-
-</html>
 
 
 When you use __generic_es8388__ with PlatformIO, you can override each pin individually in the platformio.ini file. For the available defines please check the [board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8388/board_def.h)
