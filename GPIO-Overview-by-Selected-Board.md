@@ -11,173 +11,44 @@ Selected Boards:
 - 11 generic_es8311
 
 
-<TABLE CELLSPACING="0" COLS="11" BORDER="0">
-	<COLGROUP SPAN="2" WIDTH="115"></COLGROUP>
-	<COLGROUP WIDTH="53"></COLGROUP>
-	<COLGROUP WIDTH="65"></COLGROUP>
-	<COLGROUP WIDTH="51"></COLGROUP>
-	<COLGROUP WIDTH="45"></COLGROUP>
-	<COLGROUP WIDTH="48"></COLGROUP>
-	<COLGROUP WIDTH="44"></COLGROUP>
-	<COLGROUP WIDTH="48"></COLGROUP>
-	<COLGROUP WIDTH="51"></COLGROUP>
-	<COLGROUP WIDTH="51"></COLGROUP>
-	<TR>
-		<TH HEIGHT="22" ALIGN="LEFT">Interface</TD>
-		<TH ALIGN="LEFT">Pin</TD>
-		<TH ALIGN="RIGHT" SDVAL="1" SDNUM="9;">1</TH>
-		<TH ALIGN="RIGHT" SDVAL="2" SDNUM="9;">2</TH>
-		<TH ALIGN="RIGHT" SDVAL="3" SDNUM="9;">3</TH>
-		<TH ALIGN="RIGHT" SDVAL="4" SDNUM="9;">4</TH>
-		<TH ALIGN="RIGHT" SDVAL="5" SDNUM="9;">5</TH>
-		<TH ALIGN="RIGHT" SDVAL="6" SDNUM="9;">6</TH>
-		<TH ALIGN="RIGHT" SDVAL="7" SDNUM="9;">7</TH>
-		<Th ALIGN="RIGHT" SDVAL="10" SDNUM="9;">10</TH>
-		<Th ALIGN="RIGHT" SDVAL="10" SDNUM="9;">11</TH>
+<!DOCTYPE html>
 
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">I2C</FONT></TD>
-		<TD ALIGN="LEFT">sda</TD>
-		<TD ALIGN="RIGHT" SDVAL="18" SDNUM="9;">18</TD>
-		<TD ALIGN="RIGHT" SDVAL="18" SDNUM="9;">18</TD>
-		<TD ALIGN="RIGHT" SDVAL="18" SDNUM="9;">18</TD>
-		<TD ALIGN="RIGHT" SDVAL="8" SDNUM="9;">8</TD>
-		<TD ALIGN="RIGHT" SDVAL="33" SDNUM="9;">33</TD>
-		<TD ALIGN="RIGHT" SDVAL="33" SDNUM="9;">33</TD>
-		<TD ALIGN="RIGHT" SDVAL="18" SDNUM="9;">18</TD>
-		<TD ALIGN="RIGHT" SDVAL="33" SDNUM="9;">33</TD>
-		<TD ALIGN="RIGHT" SDVAL="18" SDNUM="9;">18</TD>
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT"><FONT FACE="Times New Roman">I2C</FONT></TD>
-		<TD ALIGN="LEFT">scl</TD>
-		<TD ALIGN="RIGHT" SDVAL="23" SDNUM="9;">23</TD>
-		<TD ALIGN="RIGHT" SDVAL="23" SDNUM="9;">23</TD>
-		<TD ALIGN="RIGHT" SDVAL="23" SDNUM="9;">23</TD>
-		<TD ALIGN="RIGHT" SDVAL="7" SDNUM="9;">7</TD>
-		<TD ALIGN="RIGHT" SDVAL="32" SDNUM="9;">32</TD>
-		<TD ALIGN="RIGHT" SDVAL="32" SDNUM="9;">32</TD>
-		<TD ALIGN="RIGHT" SDVAL="23" SDNUM="9;">23</TD>
-		<TD ALIGN="RIGHT" SDVAL="32" SDNUM="9;">32</TD>
-		<TD ALIGN="RIGHT" SDVAL="23" SDNUM="9;">23</TD>
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT">I2S</TD>
-		<TD ALIGN="LEFT"><FONT FACE="Times New Roman">bck</FONT></TD>
-		<TD ALIGN="RIGHT" SDVAL="5" SDNUM="9;">5</TD>
-		<TD ALIGN="RIGHT" SDVAL="5" SDNUM="9;">5</TD>
-		<TD ALIGN="RIGHT" SDVAL="5" SDNUM="9;">5</TD>
-		<TD ALIGN="RIGHT" SDVAL="18" SDNUM="9;">18</TD>
-		<TD ALIGN="RIGHT" SDVAL="27" SDNUM="9;">27</TD>
-		<TD ALIGN="RIGHT" SDVAL="27" SDNUM="9;">27</TD>
-		<TD ALIGN="RIGHT" SDVAL="5" SDNUM="9;">5</TD>
-		<TD ALIGN="RIGHT" SDVAL="27" SDNUM="9;"><FONT FACE="Times New Roman">27</FONT></TD>
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT">I2S</TD>
-		<TD ALIGN="LEFT"><FONT FACE="Times New Roman">ws</FONT></TD>
-		<TD ALIGN="RIGHT" SDVAL="25" SDNUM="9;">25</TD>
-		<TD ALIGN="RIGHT" SDVAL="25" SDNUM="9;">25</TD>
-		<TD ALIGN="RIGHT" SDVAL="25" SDNUM="9;">25</TD>
-		<TD ALIGN="RIGHT" SDVAL="17" SDNUM="9;">17</TD>
-		<TD ALIGN="RIGHT" SDVAL="25" SDNUM="9;">25</TD>
-		<TD ALIGN="RIGHT" SDVAL="26" SDNUM="9;">26</TD>
-		<TD ALIGN="RIGHT" SDVAL="25" SDNUM="9;">25</TD>
-		<TD ALIGN="RIGHT" SDVAL="25" SDNUM="9;">25</TD>
-		<TD ALIGN="RIGHT" SDVAL="5" SDNUM="9;">5</TD>
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT">I2S</TD>
-		<TD ALIGN="LEFT"><FONT FACE="Times New Roman">data_out</FONT></TD>
-		<TD ALIGN="RIGHT" SDVAL="26" SDNUM="9;">26</TD>
-		<TD ALIGN="RIGHT" SDVAL="26" SDNUM="9;">26</TD>
-		<TD ALIGN="RIGHT" SDVAL="26" SDNUM="9;">26</TD>
-		<TD ALIGN="RIGHT" SDVAL="12" SDNUM="9;">12</TD>
-		<TD ALIGN="RIGHT" SDVAL="26" SDNUM="9;">26</TD>
-		<TD ALIGN="RIGHT" SDVAL="25" SDNUM="9;">25</TD>
-		<TD ALIGN="RIGHT" SDVAL="26" SDNUM="9;">26</TD>
-		<TD ALIGN="RIGHT" SDVAL="26" SDNUM="9;">26</TD>
-		<TD ALIGN="RIGHT" SDVAL="26" SDNUM="9;">26</TD>
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT">I2S</TD>
-		<TD ALIGN="LEFT">data_in</TD>
-		<TD ALIGN="RIGHT" SDVAL="35" SDNUM="9;">35</TD>
-		<TD ALIGN="RIGHT" SDVAL="35" SDNUM="9;">35</TD>
-		<TD ALIGN="RIGHT" SDVAL="35" SDNUM="9;">35</TD>
-		<TD ALIGN="RIGHT" SDVAL="46" SDNUM="9;">46</TD>
-		<TD ALIGN="RIGHT" SDVAL="35" SDNUM="9;">35</TD>
-		<TD ALIGN="RIGHT" SDVAL="35" SDNUM="9;">35</TD>
-		<TD ALIGN="RIGHT" SDVAL="35" SDNUM="9;">35</TD>
-		<TD ALIGN="RIGHT" SDVAL="35" SDNUM="9;">35</TD>
-		<TD ALIGN="RIGHT" SDVAL="35" SDNUM="9;">35</TD>
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT">I2S</TD>
-		<TD ALIGN="LEFT"><FONT FACE="Times New Roman">mclk</FONT></TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">0</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">0</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">0</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">0</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">0</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">0</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">0</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">0</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">0</TD>
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT">SPI</TD>
-		<TD ALIGN="LEFT"><FONT FACE="Times New Roman">cs</FONT></TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">13</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">13</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">13</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">13</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">13</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">13</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">13</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">13</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">13</TD>
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT">SPI</TD>
-		<TD ALIGN="LEFT"><FONT FACE="Times New Roman">miso</FONT></TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">2</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">2</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">2</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">2</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">2</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">2</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">2</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">2</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">2</TD>
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT">SPI</TD>
-		<TD ALIGN="LEFT"><FONT FACE="Times New Roman">mosi</FONT></TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">15</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">15</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">15</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">15</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">15</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">15</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">15</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">15</TD>
-	</TR>
-	<TR>
-		<TD HEIGHT="22" ALIGN="LEFT">SPI</TD>
-		<TD ALIGN="LEFT"><FONT FACE="Times New Roman">clk</FONT></TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
-		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
-	</TR>
-</TABLE>
+<html>
+<head>
+	
+	
+	<title></title>
+	<meta name="generator" content="LibreOffice 7.3.7.2 (Linux)"/>
+	<style type="text/css">
+		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
+		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
+		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
+		comment { display:none;  } 
+	</style>
+	
+</head>
+
+<body>
+
+
+Interface | Pin | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 10 | 11
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+I2C | sda | 18 | 18 | 18 | 8 | 33 | 33 | 18 | 33 | 18
+I2C | scl | 23 | 23 | 23 | 7 | 32 | 32 | 23 | 32 | 23
+I2S | bck | 5 | 5 | 5 | 18 | 27 | 27 | 5 | 27 | 5
+I2S | ws | 25 | 25 | 25 | 17 | 25 | 26 | 25 | 25 | 25
+I2S | data_out | 26 | 26 | 26 | 12 | 26 | 25 | 26 | 26 | 26
+I2S | data_in | 35 | 35 | 35 | 46 | 35 | 35 | 35 | 35 | 35
+I2S | mclk | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+SPI | cs | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13
+SPI | miso | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2
+SPI | mosi | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15
+SPI | clk | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14
+
+
+</body>
+
+</html>
 
 
 When you use __generic_es8388__ with PlatformIO, you can override each pin individually in the platformio.ini file. For the available defines please check the [board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8388/board_def.h)
