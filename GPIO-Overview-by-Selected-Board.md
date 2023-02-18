@@ -11,7 +11,6 @@ Selected Boards:
 - 11 generic_es8311
 
 
-
 <TABLE CELLSPACING="0" COLS="10" BORDER="0">
 	<COLGROUP SPAN="2" WIDTH="115"></COLGROUP>
 	<COLGROUP WIDTH="53"></COLGROUP>
@@ -177,7 +176,6 @@ Selected Boards:
 		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
 		<TD ALIGN="RIGHT" SDVAL="0" SDNUM="9;">14</TD>
 	</TR>
-
 </TABLE>
 
 
