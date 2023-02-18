@@ -27,7 +27,7 @@ SPI | clk | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14
 
 
 
-When you use __generic_es8388__ with PlatformIO, you can override each pin individually in the platformio.ini file. For the available defines please check the [board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8388/board_def.h)
+When you use __generic__ versions with PlatformIO, you can override each pin individually in the platformio.ini file. For the available defines please check the [es8388 board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8388/board_def.h) or the [es8311 board_def.h](). In Arduino you can define your own pins by creating kit_custom_pins.h! 
 
 ## Defines 
 
