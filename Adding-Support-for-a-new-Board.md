@@ -1,4 +1,4 @@
-Before creating a new board, you should consider to use one of the generic boards as a starting point and using your __kit_custom_pins.h__ file to define your custom pins. Further [details can be found here](https://github.com/pschatzmann/arduino-audiokit/wiki/GPIO-Overview-by-Selected-Board)
+Before creating the definition of a new board (with a new board number), you should consider to use one of the generic boards as a starting point and using your __kit_custom_pins.h__ file to define your custom pins. Further [details can be found here](https://github.com/pschatzmann/arduino-audiokit/wiki/GPIO-Overview-by-Selected-Board)
 
 To define a __new board__ follow these steps:
 1) Get a new free board number for the [AudioKitSettings.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/AudioKitSettings.h) and update the Readme.md
