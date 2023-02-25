@@ -1,3 +1,5 @@
+Before creating a new board, you should consider to use one of the generic boards as a starting point and using your kit_custom_pins.h file to define your custom pins.
+
 To define a new board follow these steps:
 1) Get a new free board number for the [AudioKitSettings.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/AudioKitSettings.h) and update the Readme.md
 2) Create a new directory in /src/audio_board. I suggest to use the same name like in https://github.com/espressif/esp-adf/tree/master/components/audio_board
