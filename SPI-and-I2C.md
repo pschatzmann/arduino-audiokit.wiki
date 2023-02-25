@@ -20,4 +20,4 @@ SPI (using VSPI) is used by default to communicate with the SD Drive. This can b
 
 Fortunately the SD related pins are the same across all boards!
 
-Further information can be found in the [next chapter](https://github.com/pschatzmann/arduino-audiokit/wiki/Problems-with-the-SD-Drive-or-some-conflicting-Buttons).
+Further information on how to use the SD drive can be found in the [next chapter](https://github.com/pschatzmann/arduino-audiokit/wiki/Problems-with-the-SD-Drive-or-some-conflicting-Buttons).
