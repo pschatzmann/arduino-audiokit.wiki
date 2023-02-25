@@ -18,4 +18,6 @@ so it is critical that you select the right board number
 
 SPI (using VSPI) is used by default to communicate with the SD Drive. This can be configured with the help of __AUDIOKIT_SD_SPI__ in AudioKitSettings.h. Please note that you don't need SPI if you access the drive via SDMMC. In this case you can deactivate it by setting AUDIOKIT_SETUP_SD 0.
 
+Fortunately the SD related pins are the same across all boards!
+
 Further information can be found in the [next chapter](https://github.com/pschatzmann/arduino-audiokit/wiki/Problems-with-the-SD-Drive-or-some-conflicting-Buttons).
