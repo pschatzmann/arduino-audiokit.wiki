@@ -3,6 +3,10 @@ __Question__: Which Board do I need to select?
 __Answer__: If the board is based on an ESP32, use the ESP32 Dev Module. Only the esp32_s2_kaluga_1_v1_2 is based on an ESP32-S2!
 
 -----------------------------------------------------------------
+__Question__: The AudioTools library has a AudioKitStream class. Do I still need to install this library.
+
+__Answer__: Absolutely yes: The AudioTools is just providing an Arduino Stream API on top of the functionality provided by this library.
+-----------------------------------------------------------------
 
 __Question__: Unfortunately, after compiling and flashing your code (i.e. player-sd-audiokit), I am getting the following error messages
 ```
