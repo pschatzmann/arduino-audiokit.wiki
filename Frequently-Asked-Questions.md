@@ -86,7 +86,7 @@ kit.setVolume(value);
 ```
 -----------------------------------------------------------------
 
-__Question__: The audio input is to loud or not loud enough!
+__Question__: The audio input is too loud or not loud enough!
 
 __Answer__:  - The ADF API unfortunately does not have a standard way to define the microphone gain, but you can use the function provided by the audio driver: e.g. esp_err_t es8388_set_mic_gain(es_mic_gain_t gain); See [this discussion](https://github.com/pschatzmann/arduino-audiokit/discussions/53).
 
