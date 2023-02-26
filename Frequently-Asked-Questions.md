@@ -68,7 +68,9 @@ Error:   codec init failed!
 Error:   audio_hal_init
 [E] AudioKit.h : 185 - begin faild: please verify your AUDIOKIT_BOARD setting: 5
 ```
-__Answer__ As the error message indicates you have selected __the wrong AUDIOKIT_BOARD__. There are many versions of the __AI Thinker AudioKit board__ new newer ones use a ES8388 audio chip (use 5), the older ones an AC101 (use 6). Unfortunately both of them are v2.2. I think you have an old board, so just change the value to 6 in the configuration as indicated in the [readme](https://github.com/pschatzmann/arduino-audiokit) of the project. If you have a board marked as 2957 it is quite impossible to tell what you have and you need to check all settings. Please note that the setting must be updated in the libraries/arduino-audiokit/src/AudioKitSettings.h file. __Using a define in the sketch does not work!__
+__Answer__ 
+As the error message indicates you have selected __the wrong AUDIOKIT_BOARD__. There are many versions of the __AI Thinker AudioKit board__ new newer ones use a ES8388 audio chip (use 5), the older ones an AC101 (use 6). Unfortunately both of them are v2.2. I think you have an old board, so just change the value to 6 in the configuration as indicated in the [readme](https://github.com/pschatzmann/arduino-audiokit) of the project. If you have a board marked as 2957 it is quite impossible to tell what you have and you need to check all settings. Please note that the setting must be updated in the libraries/arduino-audiokit/src/AudioKitSettings.h file. __Using a define in the sketch does not work!__
+
 -----------------------------------------------------------------
 
 __Question__: The volume is too low
