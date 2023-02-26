@@ -84,12 +84,6 @@ __Answer__:  You can adjust the volume in the sketch by calling setVolume() meth
 ```
 kit.setVolume(value);
 ```
------------------------------------------------------------------
-
-__Question__: The audio input is too loud or not loud enough!
-
-__Answer__:  - The ADF API unfortunately does not have a standard way to define the microphone gain, but you can use the function provided by the audio driver: e.g. esp_err_t es8388_set_mic_gain(es_mic_gain_t gain); See [this discussion](https://github.com/pschatzmann/arduino-audiokit/discussions/53).
-
 
 -----------------------------------------------------------------
 
@@ -98,6 +92,12 @@ __Question__: The AI Thinker AudioKit 2957 has a low max volume on speakers as w
 __Answer__:  In AudioKitSettings.h change setting AI_THINKER_ES8388_VOLUME_HACK to 1
 
 I also added the option 2 [based on the proposal provided by rfob](https://github.com/pschatzmann/arduino-audiokit/issues/45)
+
+-----------------------------------------------------------------
+
+__Question__: The audio input is too loud or not loud enough!
+
+__Answer__:  - The ADF API unfortunately does not have a standard way to define the microphone gain, but you can use the function provided by the audio driver: e.g. esp_err_t es8388_set_mic_gain(es_mic_gain_t gain); See [this discussion](https://github.com/pschatzmann/arduino-audiokit/discussions/53).
 
 -----------------------------------------------------------------
 
