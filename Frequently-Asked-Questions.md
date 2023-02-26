@@ -86,11 +86,13 @@ __Answer__:  In AudioKitSettings.h change setting AI_THINKER_ES8388_VOLUME_HACK 
 I also added the option 2 [based on the proposal provided by rfob](https://github.com/pschatzmann/arduino-audiokit/issues/45)
 
 - __Question__: I am getting compile errors
+
 __Answer__: 
   - Make sure that the Compiler warnings are set to __default__ (in the Preferences)
   - Make sure that you use a __recent ESP32 board implementation version__: Versions >= 1.0.6 have been tested
   
 
 - __Question__: The audio input is to loud or not loud enough!
+
 __Answer__:  - The ADF API unfortunately does not have a standard way to define the microphone gain, but you can use the function provided by the audio driver: e.g. esp_err_t es8388_set_mic_gain(es_mic_gain_t gain);
 
