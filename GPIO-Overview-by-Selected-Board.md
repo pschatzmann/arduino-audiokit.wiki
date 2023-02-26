@@ -1,4 +1,4 @@
-For the audio to work with your board you need to select the right audio chip (e.g. ES8388) and have the right I2C and I2S pins defined.
+For the audio to work with your board you need to select the right audio chip (e.g. ES8388) and have the right I2C and I2S pins defined. Unfortunately there is a big variety of different alternatives.
 
 Selected Boards:
 
