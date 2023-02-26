@@ -1,3 +1,5 @@
+For the audio to work with your board you need to select the right audio chip (e.g. ES8388) and have the right I2C and I2S pins defined.
+
 Selected Boards:
 
 - 1 lyrat_v4_3 (ES8388)
