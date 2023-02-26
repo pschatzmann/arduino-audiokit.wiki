@@ -82,6 +82,7 @@ kit.setVolume(value);
 __Question__: The AI Thinker AudioKit 2957 has a low max volume on speakers as well as headphones.__
 
 __Answer__:  In AudioKitSettings.h change setting AI_THINKER_ES8388_VOLUME_HACK to 1
+
 I also added the option 2 [based on the proposal provided by rfob](https://github.com/pschatzmann/arduino-audiokit/issues/45)
 
 -----------------------------------------------------------------
