@@ -93,7 +93,7 @@ __Answer__:  - The ADF API unfortunately does not have a standard way to define 
 
 -----------------------------------------------------------------
 
-__Question__: The AI Thinker AudioKit 2957 has a low max volume on speakers as well as headphones.__
+__Question__: The AI Thinker AudioKit 2957 has a low max volume on speakers as well as headphones.
 
 __Answer__:  In AudioKitSettings.h change setting AI_THINKER_ES8388_VOLUME_HACK to 1
 
