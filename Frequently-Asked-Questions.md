@@ -69,6 +69,7 @@ Error:   audio_hal_init
 [E] AudioKit.h : 185 - begin faild: please verify your AUDIOKIT_BOARD setting: 5
 ```
 __Answer__: As the error message indicates you have selected __the wrong AUDIOKIT_BOARD__. There are many versions of the __AI Thinker AudioKit board__: new newer ones use a ES8388 audio chip (use 5), the older ones an AC101 (use 6). Unfortunately both of them are v2.2. I think you have an old board, so just change the value to 6 in the configuration as indicated in the [readme](https://github.com/pschatzmann/arduino-audiokit) of the project. If you have a board marked as 2957 it is quite impossible to tell what you have and you need to check all settings. Please note that the setting must be updated in the libraries/arduino-audiokit/src/AudioKitSettings.h file. __Using a define in the sketch does not work!__
+-----------------------------------------------------------------
 
 - __Question__: The volume is too low
 
@@ -76,7 +77,7 @@ __Answer__:  You can adjust the volume in the sketch by calling setVolume() meth
 ```
 kit.setVolume(value);
 ```
-
+-----------------------------------------------------------------
 
 - __Question__: __The AI Thinker AudioKit 2957 has a low max volume on speakers as well as headphones.__
 
@@ -85,6 +86,7 @@ __Answer__:  In AudioKitSettings.h change setting AI_THINKER_ES8388_VOLUME_HACK 
 #define AI_THINKER_ES8388_VOLUME_HACK 1
 ```
 I also added the option 2 [based on the proposal provided by rfob](https://github.com/pschatzmann/arduino-audiokit/issues/45)
+-----------------------------------------------------------------
 
 - __Question__: I am getting compile errors
 
@@ -92,8 +94,10 @@ __Answer__:
   - Make sure that the Compiler warnings are set to __default__ (in the Preferences)
   - Make sure that you use a __recent ESP32 board implementation version__: Versions >= 1.0.6 have been tested
   
+-----------------------------------------------------------------
 
 - __Question__: The audio input is to loud or not loud enough!
 
 __Answer__:  - The ADF API unfortunately does not have a standard way to define the microphone gain, but you can use the function provided by the audio driver: e.g. esp_err_t es8388_set_mic_gain(es_mic_gain_t gain);
 
+-----------------------------------------------------------------
