@@ -34,17 +34,20 @@ void setup() {
 ## SDMMC Library
 
 All DIP Switches must be in the on position: SDMMC is using the following pins:
- * SD Card | ESP32
- *    D2       12
- *    D3       13
- *    CMD      15
- *    VSS      GND
- *    VDD      3.3V
- *    CLK      14
- *    VSS      GND
- *    D0       2  (add 1K pull up after flashing)
- *    D1       4
- */
+```
+  SD Card | ESP32
+     D2       12
+     D3       13
+     CMD      15
+     VSS      GND
+     VDD      3.3V
+     CLK      14
+     VSS      GND
+     D0       2  (add 1K pull up after flashing)
+     D1       4
+ 
+```
+
 The ESP32 provides an example to test the SDMMC...
 
 ## Formatting
