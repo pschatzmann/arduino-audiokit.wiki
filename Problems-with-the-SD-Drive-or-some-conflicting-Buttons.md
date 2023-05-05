@@ -7,7 +7,7 @@ You can also switch off the automatic SD initialization:
 - At compile time: (e.g. in the AudioKitSettings.h) by defining AUDIOKIT_SETUP_SD to 0 if you do not intent to use the SD card. 
 - At runtime: by setting the sd_active to false in the AudioKitConfig that is passed to the begin method.
 Example:
-```
+```C++
   auto cfg = kit.defaultConfig();
   cfg.bits_per_sample = 16;
   cfg.channels = 1;
@@ -17,7 +17,7 @@ Example:
 ```
 In some exceptional cases you might want to use the SD of the AudioKit w/o setting up any AudioKitStream. In this case you have to initialize the SD SPI pins yourself:
 
-```
+```C++
 // These pins are defined in the HAL
 // #define PIN_AUDIO_KIT_SD_CARD_CS 13  
 // #define PIN_AUDIO_KIT_SD_CARD_MISO 2
