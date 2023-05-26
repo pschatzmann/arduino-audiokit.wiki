@@ -27,9 +27,9 @@ SPI | miso | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2
 SPI | mosi | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15
 SPI | clk | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14
 
+The selected board is loading the information which is defined in [src/audio_board](https://github.com/pschatzmann/arduino-audiokit/tree/main/src/audio_board) as default values. These values however can be changed by overwriting the [AudioKitConig](https://pschatzmann.github.io/arduino-audiokit/html/structaudiokit_1_1_audio_kit_config.html) values. 
 
-
-When you use __generic__ versions with PlatformIO, you can override each pin individually in the platformio.ini file. For the available defines please check the [es8388 board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8388/board_def.h) or the [es8311 board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8311/board_def.h). In Arduino you can define your own pins by creating kit_custom_pins.h! 
+When you use __generic__ versions with PlatformIO, you can also override each pin individually in the platformio.ini file. For the available defines please check the [es8388 board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8388/board_def.h) or the [es8311 board_def.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/audio_board/generic_es8311/board_def.h). 
 
 ## Defines 
 
