@@ -105,6 +105,6 @@ __Question__: I am getting compile errors
 
 __Answer__: 
   - Make sure that the Compiler warnings are set to __default__ (in the Preferences)
-  - Make sure that you use a __recent ESP32 board implementation version__: Versions >= 1.0.6 have been tested however you should use an actual version. E.g. 2.0.9. You can check your verson in the Board Manager
+  - Make sure that you use a __recent ESP32 board implementation version__: Versions >= 2.0.0 have been tested however you should use an actual version. E.g. 2.0.9. You can check your verson in the Board Manager
   
 -----------------------------------------------------------------
