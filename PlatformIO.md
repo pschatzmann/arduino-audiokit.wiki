@@ -1,4 +1,4 @@
-1. Create a new PlatformIO project. Select the Arduino framework and the correct board type. For the regular AudioKit or LyraT boards select Espressif ESP32 Dev Module as board type.
+1. Create a new PlatformIO project. Select the Arduino framework and the correct board type. _For the regular AudioKit or LyraT boards select Espressif ESP32 Dev Module as board type_.
 2. Add the following lines to your platformio.ini file:
 
 ```
