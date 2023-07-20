@@ -4,7 +4,7 @@
 ```
 lib_deps = https://github.com/pschatzmann/arduino-audiokit-hal
 lib_ldf_mode = deep+
-build_flags = -DCORE_DEBUG_LEVEL=5 -DAUDIOKIT_BOARD=5 
+build_flags = -DAUDIOKIT_BOARD=5 
 monitor_speed = 115200
 ```
 3. Correct the -DAUDIOKIT_BOARD above for the board you are using. The full list of the supported boards and settings can be found in [AudioKitSettings.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/AudioKitSettings.h)
