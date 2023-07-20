@@ -1,18 +1,15 @@
-1. Create a new PlatformIO Arduino Project for the ESP32
-2. Update platformio.ini
+1. Create a new PlatformIO project. Select the Arduino framework and Espressif ESP32 Dev Module as the board type.
+2. Add the following lines to your platformio.ini file:
 
 ```
-; PlatformIO Project Configuration File for arduino-audiokit-hal
-[env:esp32dev]
-platform = espressif32
-board = esp32dev
-framework = arduino
 lib_deps = https://github.com/pschatzmann/arduino-audiokit-hal
 lib_ldf_mode = deep+
 build_flags = -DCORE_DEBUG_LEVEL=5 -DAUDIOKIT_BOARD=5 
 monitor_speed = 115200
 ```
-3. Create you sketch
-4. Compile
+3. Correct the -DAUDIOKIT_BOARD above for the board you are using. The full list of the supported boards and settings can be found in [AudioKitSettings.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/AudioKitSettings.h)
+For example, to use a LyraT v4.3 board (AUDIOKIT_BOARD type 1), edit -DAUDIOKIT_BOARD=5 to -DAUDIOKIT_BOARD=1.
+You don’t need to make the changes in the AudioKitSettings.h file itself.
+3. Create your sketch in main.cpp.
+4. Compile and upload
 
-The full list of the supported boards and settings can be found in [AudioKitSettings.h](https://github.com/pschatzmann/arduino-audiokit/blob/main/src/AudioKitSettings.h)
