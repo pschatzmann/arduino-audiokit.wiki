@@ -1,6 +1,6 @@
 __Question__: Which Board do I need to select?
 
-__Answer__: If the board is based on an ESP32, use the ESP32 Dev Module. Only the esp32_s2_kaluga_1_v1_2 is based on an ESP32-S2!
+__Answer__: If the board is based on an ESP32, use the ESP32 Dev Module. If you have a board which uses an s2,s3 or c3 processor use the corresponding Dev Module!
 
 -----------------------------------------------------------------
 __Question__: The AudioTools library has a AudioKitStream class. Do I still need to install this library ?
