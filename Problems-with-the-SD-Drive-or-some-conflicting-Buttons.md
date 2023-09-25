@@ -1,5 +1,5 @@
 ## SD / SDFAT Library
-The working of the SD drive depends on the dip switches. Please check the documentation of your board. Usually the setting OFF, ON, ON, OFF, OFF is recommended.  
+The working of the SD drive depends on the dip switches. Please check the documentation of your board. Usually the setting __OFF, ON, ON, OFF, OFF__ is recommended.  
 
 Please note that an active SD drive might also deactivate some of the buttons because the same GPIOs are used.
 
@@ -33,7 +33,7 @@ void setup() {
 
 ## SDMMC Library
 
-All DIP Switches must be in the on position: SDMMC is using the following pins:
+__All DIP Switches__ must be in the __on__ position: SDMMC is using the following pins:
 ```
   SD Card | ESP32
      D2       12
