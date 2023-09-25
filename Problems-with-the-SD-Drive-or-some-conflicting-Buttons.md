@@ -33,7 +33,7 @@ void setup() {
 
 ## SDMMC Library
 
-__All DIP Switches__ must be in the __on__ position: SDMMC is using the following pins:
+__All DIP Switches__ must be in the __ON__ position: SDMMC is using the following pins:
 ```
   SD Card | ESP32
      D2       12
