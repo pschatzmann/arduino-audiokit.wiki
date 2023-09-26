@@ -33,7 +33,7 @@ void setup() {
 
 ## SDMMC Library
 
-__All DIP Switches__ must be in the __ON__ position: SDMMC is using the following pins:
+The ESP32 provides an example to test the SDMMC which is using the following pins:
 ```
   SD Card | ESP32
      D2       12
@@ -45,10 +45,28 @@ __All DIP Switches__ must be in the __ON__ position: SDMMC is using the followin
      VSS      GND
      D0       2  (add 1K pull up after flashing)
      D1       4
- 
 ```
 
-The ESP32 provides an example to test the SDMMC...
+### 1 Bit Mode
+
+__The DIP Switches__ must be in the __N/A, OFF, ON, OFF, OFF__ position. This has the advantage that you can still use the Key 2 if you set the first Dip Switch to ON! The critical setting here is to activate CMD.
+
+### 4 Bit Mode
+
+__The DIP Switches__ must be in the __OFF, ON, ON, OFF, OFF__ position. The critical setting here is to activate CMD and DATA3
+ 
+### ESP32-S3
+For the ESP32-S3 you need to define the pins:
+
+```
+   //1 bit mode
+   setPins(ESP_SD_PIN_CLK, ESP_SD_PIN_CMD, ESP_SD_PIN_D0);
+   //4 bit mode
+   setPins(clk, cmd, ESP_SD_PIN_D0, ESP_SD_PIN_D1, ESP_SD_PIN_D2, ESP_SD_PIN_D3);
+```
+
+    // Please note that ESP32 does not allow pin change and will always fail.
+
 
 ## Formatting
 
