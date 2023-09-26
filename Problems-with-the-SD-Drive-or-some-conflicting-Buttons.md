@@ -1,3 +1,5 @@
+The Audio Boards have different DIP Switches. On some boards the word ON is printed on the upper left corder of the Switch. We will use the word ON, if the switch is in the upper position showing away from you.
+
 ## SD / SDFAT Library
 The working of the SD drive depends on the dip switches. Please check the documentation of your board. Usually the setting __OFF, ON, ON, OFF, OFF__ is recommended.  
 
