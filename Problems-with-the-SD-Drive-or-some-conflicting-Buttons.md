@@ -66,7 +66,7 @@ For the ESP32-S3 you need to define the pins:
    //1 bit mode
    setPins(ESP_SD_PIN_CLK, ESP_SD_PIN_CMD, ESP_SD_PIN_D0);
    //4 bit mode
-   setPins(clk, cmd, ESP_SD_PIN_D0, ESP_SD_PIN_D1, ESP_SD_PIN_D2, ESP_SD_PIN_D3);
+   setPins(ESP_SD_PIN_CLK, ESP_SD_PIN_CMD, ESP_SD_PIN_D0, ESP_SD_PIN_D1, ESP_SD_PIN_D2, ESP_SD_PIN_D3);
 ```
 
 Please note that ESP32 does not allow pin change and will always fail.
