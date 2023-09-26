@@ -55,7 +55,7 @@ __The DIP Switches__ must be in the __N/A, OFF, ON, OFF, OFF__ position. This ha
 
 ### 4 Bit Mode
 
-__The DIP Switches__ must be in the __OFF, ON, ON, OFF, OFF__ position. The critical setting here is to activate CMD and DATA3
+__The DIP Switches__ must be in the __OFF, ON, ON, OFF, OFF__ position. The critical setting here is to activate CMD and DATA3 are active.
  
 ### ESP32-S3
 For the ESP32-S3 you need to define the pins:
