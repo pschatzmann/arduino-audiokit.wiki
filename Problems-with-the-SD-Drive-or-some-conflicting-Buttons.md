@@ -51,7 +51,7 @@ The ESP32 provides an example to test the SDMMC which is using the following pin
 
 ### 1 Bit Mode
 
-__The DIP Switches__ must be in the __N/A, OFF, ON, OFF, OFF__ position. This has the advantage that you can still use the Key 2 if you set the first Dip Switch to ON! The critical setting here is to activate CMD.
+__The DIP Switches__ must be in the __N/A, OFF, ON, OFF, OFF__ position. This has the advantage that you can still use the KEY2 if you set the first Dip Switch to ON! The critical setting here is to activate CMD.
 
 ### 4 Bit Mode
 
