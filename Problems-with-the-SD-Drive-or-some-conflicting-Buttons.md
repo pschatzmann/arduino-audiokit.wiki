@@ -1,3 +1,5 @@
+# AI Thinker AudioKit
+
 The Audio Boards have different DIP Switches. On some boards the word ON is printed on the upper left corder of the switch. We will use the word ON, in our documentation if the switch is in the upper position showing away from you.
 
 ## SD / SDFAT Library
